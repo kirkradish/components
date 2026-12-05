@@ -5,6 +5,7 @@
 body {
   padding: 2em;
   font-family: Roboto, sans-serif;
+  color: #131B2B;
 }
 
 .msd-container {
@@ -13,6 +14,7 @@ body {
 }
 
 .msd-header {
+  color: #CFEAE0;
   position: relative;
   z-index: 100;
   display: flex;
@@ -21,34 +23,36 @@ body {
   padding: 1em;
   width: 100%;
   border-radius: 1.5em;
-  background: #08ff08;
+  background: #5B91A3;
   box-shadow: 0 5px 5px rgba(0,0,0,.125);
+  cursor: pointer;
 }
 .msd-header:hover {
-  color: #ffffff;
-  background: #06cf06;
+  color: #CFEAE0;
+  background: #2F4A63;
 }
 
-.mds-toggle-icon {
+.msd-toggle-icon {
   font-size: .75em;
   text-decoration: underline;
 }
 
-.msd-dropdown {
+.msd-list {
   position: absolute;
   top: 1.5em;
-  padding: 2.5em 0 1em 0;
+  padding: 2em 0 1em 0;
   width: 100%;
   border-radius: 0 0 1.5em 1.5em;
   box-shadow: 0 5px 5px rgba(0,0,0,.125);
 }
 
-.msd-dropdown label{
+.msd-list label{
   display: block;
-  padding: 1em;
+  padding: .75em 1em;
+  cursor: pointer;
 }
-.msd-dropdown label:hover {
-  background-color: #f2f2f2;
+.msd-list label:hover {
+  background-color: #CFEAE0;
 }
 
 .hide { display: none; }
