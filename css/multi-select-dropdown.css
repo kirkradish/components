@@ -14,7 +14,7 @@ body {
 }
 
 .msd-header {
-  color: #CFEAE0;
+  color: #2F4A63;
   position: relative;
   z-index: 100;
   display: flex;
@@ -23,7 +23,7 @@ body {
   padding: 1em;
   width: 100%;
   border-radius: 1.5em;
-  background: #5B91A3;
+  background: #B9E4E8;
   box-shadow: 0 5px 5px rgba(0,0,0,.125);
   cursor: pointer;
 }
@@ -52,8 +52,8 @@ body {
   cursor: pointer;
 }
 .msd-list label:hover {
-  background-color: #CFEAE0;
+  color: #2F4A63;
+  background: #EEEEEE;
 }
 
 .hide { display: none; }
-.show { display: block; }
